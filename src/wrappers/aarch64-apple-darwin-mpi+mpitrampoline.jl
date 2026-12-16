@@ -2,13 +2,14 @@
 export libp4est, libsc, libt8
 
 using Zlib_jll
+using OCCT_jll
 using MPItrampoline_jll
 JLLWrappers.@generate_wrapper_header("t8code")
 JLLWrappers.@declare_library_product(libsc, "@rpath/libsc.4.0.0.dylib")
 JLLWrappers.@declare_library_product(libp4est, "@rpath/libp4est.4.0.0.dylib")
-JLLWrappers.@declare_library_product(libt8, "@rpath/libt8.4.0.0-26.11-dirty.dylib")
+JLLWrappers.@declare_library_product(libt8, "@rpath/libt8.4.0.0-26.12-dirty.dylib")
 function __init__()
-    JLLWrappers.@generate_init_header(Zlib_jll, MPItrampoline_jll, MPIPreferences)
+    JLLWrappers.@generate_init_header(Zlib_jll, OCCT_jll, MPItrampoline_jll, MPIPreferences)
     JLLWrappers.@init_library_product(
         libsc,
         "lib/libsc.4.0.0.dylib",
