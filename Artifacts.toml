@@ -6,7 +6,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "056c89064e2934c1047b65a85b74cec3d39447b84525f3fd25571433e79faddf"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "5a160f4b87edcd8b1e0d8671e4b0ae5e4041de76"
@@ -15,7 +15,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "341a7a63959430aaba609a6886cf8114abcbb7fd046cfc3a1a071d83f38b6e4c"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "b3c607b5996c95291295585c4e42f496b06008e3"
@@ -24,7 +24,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "970ca01cde6a66fcf19698703fa1af3375fa4177b39cea7c48f1f4bccc62b50c"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-apple-darwin-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "9e53697889a0b2b25687e5f1ca03dfa431a4fea4"
@@ -33,7 +33,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "022cbf29cdadc0e8da0ee8fc963faf482ae73b7dd18f26571ab9f9913393aed9"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-apple-darwin-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-apple-darwin-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -44,7 +44,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "cc2a09db51f022de3767ed61b2aa28296092903ca6ebe6519e3141ce1ff99883"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -55,7 +55,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "cf8d4b47ea97a365681bf7df8e7e389fd15467e6ce659aed7af08a9f47063bf2"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -66,7 +66,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "741881fa83ae60e401ef4501e69109d25d953b47634b8da992839443069286eb"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -77,7 +77,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "be6277568071db91e99a8ceed4545e2c17b884d7c723bbce2abe79bcae39b3ec"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -88,7 +88,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "1413a4f36940baca0b119cccb7e5e4a4e245a3f8f54f256ab6dfc938fe296eca"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -99,7 +99,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "487a0ae7184ad79ca568cbcc4132c0ab08a38ed6d612b2e4e474b889458ff13b"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -110,7 +110,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "a6577171938028fa4e8729be4bbc3c53d70ba633b93c2618d7db90542d076299"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-linux-musl-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "a1fe02354b6507f88182d442de2aa7789b1b1039"
@@ -119,7 +119,7 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "4b0b48d34629144810079c90cf0d6427e6eb142f5c4347dc016ee2adb5a6b6df"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "6a173fe2a6b7c2fbe8149bc3b3fc67b2108b62c8"
@@ -128,7 +128,7 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "77bd62a9b7a5974f0817e5db8c3ed2a2c58e7ff42b9a959c76e71d33a23a8e3a"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "aarch64"
 git-tree-sha1 = "275383a47a96b47a310e6b6586ce49317793f4cc"
@@ -137,7 +137,7 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "a402e63b72b66934219e5467eb20ffacdcaf6ccbc6d2514bea338948f3c78bdc"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.aarch64-unknown-freebsd-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -149,7 +149,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "8cc743f9205c36e5382fd5182c018153eb93f02dad18304cf54d8331b47a215d"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -161,7 +161,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "46238ca2ea4a1e3a1346cb7152b0d8ad1d050e3af937ec19c5fc3d8287e317fe"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -173,7 +173,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "0c0b9d7af603712cd04ed6e547d2a2827703b73e1b152b77a6940e70938eb901"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -185,7 +185,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "eb0c0d35c039bc9700fa67fc869694190b8aa767c45a74350e88dbfffd790719"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-gnueabihf-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -197,7 +197,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "14f755e12400436ee26e4a4fec7aecf13a34f121b824d03df6b791fb3d74f068"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -209,7 +209,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "36b2cdfc249f0b662ccac5cdb6afc7d528f69ab4176dc82675b783fb12e4a332"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -221,7 +221,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "9478b18997df0cb9e39a174a4b54afb50b9b6a4fc9d1e224bd993097d9c86d8a"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.armv7l-linux-musleabihf-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -232,7 +232,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "2537bbd07e95f0bbfab84fba257a49d606d4e0e2a03bea1bdb075c4854692242"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -243,7 +243,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "b738826c9ec5846c9f52e8670db08c23b576c679fc920bba08a4c18b33973989"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -254,7 +254,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "1fc81b88a04d8346de7f0896472f7dfbdb0e4887e2781f7fe99878f45360206c"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -265,7 +265,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "805ff75ec77e83871c33f7f611c9b506fc67916763e91f8a8a73b25cdc2ee557"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -276,7 +276,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "2a16f15d8662c1d93530622c887e5bb851e8d923babaf3e2fb99fdb09710762c"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -287,7 +287,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "87b369a5f914c566df5a3914b7249a0c8c9ec13f2c5b13f13cb984efee844671"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -298,17 +298,17 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "6ce523a4369400861719de00b6ec8e28c412f19f361e11d8a3e7d4936a9ddf0d"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-linux-musl-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "de1e5d5fae71dd5a6b76de51a9f18b7c2d63522c"
+git-tree-sha1 = "60a672e570f18dca1cb21c141e60e01de3db1929"
 mpi = "microsoftmpi"
 os = "windows"
 
     [[t8code.download]]
-    sha256 = "201879053b7d306e88ee09045f3d6a8d04ab8bc6563c95795fb0ea4c66affc97"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.i686-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "c63f088d6721082ae2a54bd1835ed3d63bfdd5f9e24f09dd284cc234f78c4a81"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.i686-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
 [[t8code]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -319,7 +319,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "72d226cf549379e5bca8a2614dfbd762205ba74874b0418a4c9691c882d0ae93"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -330,7 +330,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "e416072402280aed42870cfefb324fbc8baa3d9c9ff9422d3f23bc29a720c18d"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -341,7 +341,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "ea528d2c2830440c51263ea73d8bc81e1dc66e94f3d320635d6b0c372279fb86"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -352,7 +352,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "0b9cc38f122041cbde4431cf95a38e2177093a0472956a877011477e1683eb9e"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.powerpc64le-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -363,7 +363,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "db326f9ea73f612668886581f7ce72d7a3d6c3f2237d168e708bd1f23ad07e36"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -374,7 +374,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "2ac3b3d91703e46191046bded5962efd782f95e21d2dc97f07cdd8da1e8714b4"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
@@ -385,7 +385,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "1ce98fb64a702c84ac7ca552017c3b8f2c1839bfc9739f5a4ffdbd2189b1e10a"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.riscv64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "7a7537b7caefbf575b99cb2b0125db9634e55941"
@@ -394,7 +394,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "c3ecc9e6fbfabb63dda401350b9f48dc9d1d2eb8d682998d4ef199bbb594ed65"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "3a1422493f65ad73dfbddf59f5598772568473e3"
@@ -403,7 +403,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "239597d3496fdef5129734cb949da9331ccdf0551decc243d6e2235d6ae42937"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "3bcd1c5fce8617428b25422b1d66abaa18cf9b16"
@@ -412,7 +412,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "cfde2fc7dec50989ced3c44e7519165faa5537d03c21e409ed2f80f01a388844"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-apple-darwin-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "442aa901b986bdaa1b39317c224f6d709e7b73ee"
@@ -421,7 +421,7 @@ os = "macos"
 
     [[t8code.download]]
     sha256 = "eb21e6dbd65119bc12a4886fbc932ebe3276d4c4cf4193a67df595a7250ce157"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-apple-darwin-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-apple-darwin-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -432,7 +432,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "b699184e308b0bef1b7f4dd39d438cb48a9983e490aa4e92774c4a9666045516"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -443,7 +443,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "5abcf8fc129e1acb58a444fcad53bc57649b9dec700bf86543eac8f0663f6ba8"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -454,7 +454,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "d814a60e14f84d28b91a2eb2bfadc7a83019f880c72195a66a7d1b410de0736b"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+mpitrampoline.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -465,7 +465,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "471a831de502d8d5bc377fdc4c510e7e3b2894910afd7c6482b22c9943624170"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-gnu-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -476,7 +476,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "b4a63cccffc1901d73d32c33a97361d084267db3a960561be903b4127649c358"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -487,7 +487,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "635d6c3f2bcf5d618b2d13aaa4e91bb3eea90e5bef1263b628e113578f22de20"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -498,7 +498,7 @@ os = "linux"
 
     [[t8code.download]]
     sha256 = "f834f8c174d7f24bd4a45cb68414ed4ba92840d115effe98271be871dd9a18a1"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-linux-musl-cxx11-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "e9620e161ba44e63adc77970d38c0b28568dccc3"
@@ -507,7 +507,7 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "694be2b69c7d8c0cb40d79e5d2bfbbdfc0da0dcacf089523bd57a70fbf201716"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+mpiabi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "c00a972ddca0020517363d4fbbdc04cf36af6a38"
@@ -516,7 +516,7 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "ee7ade288308cbcfa81e14a32680f20aaf308c4204bea7814c041d077e78d4c3"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+mpich.tar.gz"
 [[t8code]]
 arch = "x86_64"
 git-tree-sha1 = "cc71ecc5fbd22d27b73b9cc492baadc597a44168"
@@ -525,14 +525,14 @@ os = "freebsd"
 
     [[t8code.download]]
     sha256 = "a47882cfa85a909c78ea0cd1785bb579fe35ad2831d20f638195de4f7bf84516"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-unknown-freebsd-mpi+openmpi.tar.gz"
 [[t8code]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "182d61ca6af909bb1359aacd0728eeb02a16573f"
+git-tree-sha1 = "c5dd914e0f2910b4280d7866583cb68921cbf435"
 mpi = "microsoftmpi"
 os = "windows"
 
     [[t8code.download]]
-    sha256 = "965c7f0e37d4fd7bbd7e110e8c521d9b97e4d96951b5d74e40c80db54a1e7b74"
-    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+0/t8code.v4.0.12.x86_64-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
+    sha256 = "ad944e2e0d1a5396890cfe4784559d949e941832b9ecd1f2941e1e4af28bd7c7"
+    url = "https://github.com/JuliaBinaryWrappers/t8code_jll.jl/releases/download/t8code-v4.0.12+1/t8code.v4.0.12.x86_64-w64-mingw32-cxx11-mpi+microsoftmpi.tar.gz"
